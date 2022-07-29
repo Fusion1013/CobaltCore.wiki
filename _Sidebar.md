@@ -1,2 +1,3 @@
 - [[Home]]
- - [[Patch Notes]]
+  - [[Patch Notes]]
+    - [[CobaltCore v4.1.7 Patch Notes]]
