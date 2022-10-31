@@ -26,7 +26,7 @@ Or in the YML-file:
 internal_name: your_internal_name
 ```
 
-###Optional Parameters
+### Optional Parameters
 **Material**:
 ```
 .material(Material.CLOCK)
