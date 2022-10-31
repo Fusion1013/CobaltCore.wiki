@@ -17,7 +17,14 @@ There are 4 main sections to most items, which we will cover one at a time:
 * **Item Components**: This system integrates with the Action System, in order to define custom behavior for items.
 
 ## Base Properties
-All items must have an **Internal Name**. This is the name that will be used to refer to the item in the code. Should be unique for all items. Will not impact visuals of the item. The internal name is added through code: `...new CobaltItem.Builder("internal_name")...`, or in the YML-file: `internal_name: your_internal_name`
+All items must have an **Internal Name**. This is the name that will be used to refer to the item in the code. Should be unique for all items. Will not impact visuals of the item. The internal name is added through code:
+```
+...new CobaltItem.Builder("internal_name")...
+```
+, or in the YML-file:
+```
+internal_name: your_internal_name
+```
 
 ## Enchantments
 
