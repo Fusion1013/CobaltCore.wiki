@@ -2,8 +2,8 @@
 Items created through the Core Item System can be very complex. They can be created through code, or through YML-files. If created through code, they need to be registered using the **CustomItemManager**, and if through YML-files, they need to be in the plugins **items** folder.
 **Registering an item through code:
 ```
-public static final ICustomItem TUTORIAL_ITEM = register(new CobaltItem.Builder("tutorial_item")
-   .build())
+public static final ICustomItem TUTORIAL_ITEM = CustomItemManager.register(new CobaltItem.Builder("tutorial_item")
+   .build());
 ```
 
 ## Tutorial
@@ -17,6 +17,7 @@ There are 4 main sections to most items, which we will cover one at a time:
 * **Item Components**: This system integrates with the Action System, in order to define custom behavior for items.
 
 ## Base Properties
+All items must have an **Internal Name**. This is the name that will be used to refer to the item in the code. Should be unique for all items. Will not impact visuals of the item. The internal name is added through code: `...new CobaltItem.Builder("internal_name")...`, or in the YML-file: `internal_name: your_internal_name`
 
 ## Enchantments
 
