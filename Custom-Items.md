@@ -1,8 +1,10 @@
 # Creating Custom Items
 Items created through the Core Item System can be very complex. They can be created through code, or through YML-files. If created through code, they need to be registered using the **CustomItemManager**, and if through YML-files, they need to be in the plugins **items** folder.
 **Registering an item through code:
-`public static final ICustomItem TUTORIAL_ITEM = register(new CobaltItem.Builder("tutorial_item")
-.build())`
+```
+public static final ICustomItem TUTORIAL_ITEM = register(new CobaltItem.Builder("tutorial_item")
+.build())
+```
 
 ## Tutorial
 For this tutorial, we will be going through all of the basic options for item creation, then go into a few more complicated topics and provide additional links that provide deeper knowledge.
