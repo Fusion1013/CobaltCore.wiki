@@ -3,7 +3,7 @@ Items created through the Core Item System can be very complex. They can be crea
 **Registering an item through code:
 ```
 public static final ICustomItem TUTORIAL_ITEM = register(new CobaltItem.Builder("tutorial_item")
-.build())
+   .build())
 ```
 
 ## Tutorial
