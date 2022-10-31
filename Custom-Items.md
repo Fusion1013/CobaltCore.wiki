@@ -21,9 +21,22 @@ All items must have an **Internal Name**. This is the name that will be used to 
 ```
 ...new CobaltItem.Builder("internal_name")...
 ```
-, or in the YML-file:
+Or in the YML-file:
 ```
 internal_name: your_internal_name
+```
+
+###Optional Parameters
+**Material**:
+```
+.material(Material.CLOCK)
+material: clock
+```
+
+**Model Data**:
+```
+.modelData(1337)
+model_data: 1337
 ```
 
 ## Enchantments
