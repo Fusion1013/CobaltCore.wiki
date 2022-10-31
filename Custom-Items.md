@@ -39,6 +39,13 @@ material: clock
 model_data: 1337
 ```
 
+**Display Name**:
+```
+.itemName("Tutorial Item Name")
+display_name: "Tutorial Item Name"
+```
+**NOTE**: Most item properties that take a string value get automatically passed through HexUtils, meaning color codes can be used to style text.
+
 ## Enchantments
 
 ## Crafting Recipes
