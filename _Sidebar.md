@@ -1,4 +1,5 @@
 - [[Home]]
+  - [[Custom Items]]
   - [[Patch Notes]]
     - [[CobaltCore v4.1.7 Patch Notes]]
     - [[CobaltCore v4.1.6 Patch Notes]]
