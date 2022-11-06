@@ -3,6 +3,7 @@ Item Components modify advanced behavior of items. All variables loaded from fil
 
 # Action Bar Component
 **NOTE: THE ACTION BAR COMPONENT IS MAINLY USED FOR TESTING. IT MIGHT WORK DIFFERENTLY OR FULLY STOP WORKING IN FUTURE VERSIONS**
+
 **File Structure:**
 ```
 - actionbar_component
