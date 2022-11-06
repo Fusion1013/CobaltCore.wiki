@@ -1,4 +1,5 @@
 - [[Home]]
+  - [[Actions]]
   - [[Custom Items]]
     - [[Item Components]]
   - [[Patch Notes]]
