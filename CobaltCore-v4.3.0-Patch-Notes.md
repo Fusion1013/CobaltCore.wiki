@@ -26,7 +26,7 @@
 - FEATURE: New item component: **ChargeComponent**
 - UPDATE: Now supports loading from yml files
 - UDPATE: Item Components now use a **Component Factory**, instead of creating copies & overwriting values
-- INFO: For a full list of all Item Components and how to utilize them, see https://github.com/Fusion1013/CobaltCore/wiki/Item-Components
+- INFO: For a full list of all Item Components and how to utilize them, see [[Item Components]]
 
 **ITEM LOADING**
 - UPDATE: Item loading now prints the number of items loaded to console
