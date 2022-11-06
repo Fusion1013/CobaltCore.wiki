@@ -3,7 +3,7 @@ Item Components modify advanced behavior of items. All variables loaded from fil
 
 Some Components implement the Actions System. For a full list of all actions, see [[Actions]]
 
-# Action Bar Component
+## Action Bar Component
 **NOTE: THE ACTION BAR COMPONENT IS MAINLY USED FOR TESTING. IT MIGHT WORK DIFFERENTLY OR FULLY STOP WORKING IN FUTURE VERSIONS**
 
 **File Structure:**
@@ -11,7 +11,7 @@ Some Components implement the Actions System. For a full list of all actions, se
 - actionbar_component
    component: "Component Text"
 ```
-# Charge Component
+## Charge Component
 **File Structure:**
 ```
 - charge_component
