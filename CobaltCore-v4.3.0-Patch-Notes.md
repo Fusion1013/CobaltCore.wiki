@@ -10,6 +10,7 @@
 - FEATURE: New action: **IsSneakingAction**
 - FEATURE: New action: **ItemConsumeAction**
 - FEATURE: New action: **VelocityAction**
+- INFO: For a full list of all Actions and how to utilize them, see [[Actions]]
 
 **COMMANDS**
 - UPDATE: **/setting set** now provides tab-completions for value options
