@@ -1,2 +1,22 @@
+# Overview
+Item Components modify advanced behavior of items. All variables loaded from files are optional. Example variables show the default variable value.
+
 # Action Bar Component
+**NOTE: THE ACTION BAR COMPONENT IS MAINLY USED FOR TESTING. IT MIGHT WORK DIFFERENTLY OR FULLY STOP WORKING IN FUTURE VERSIONS
+**File Structure:**
+```
+- actionbar_component
+   component: "Component Text"
+```
 # Charge Component
+**File Structure:**
+```
+- charge_component
+   charge_time: 20 ## The time in ticks it takes to charge the item
+   display_on_zero: true ## True if the action bar should get displayed when the charge percentage is at 0
+   action_bar_text: "-- < [ Charge: [VALUE]% ] > --" ## [VALUE] will get replaced by the percentage charged value
+   actions: ## The actions to execute when the charge is released
+      - action1
+      - action2
+      - ...
+```
