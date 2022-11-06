@@ -34,6 +34,7 @@
 
 **ITEM EVENT SYSTEM**
 - FEATURE: New event: **HELD_TICK**
+- FEATURE: New event: **TICK**
 
 **LOCALE**
 - UPDATE: Locale file names are no longer hard-coded, allowing for any language to be implemented through files
