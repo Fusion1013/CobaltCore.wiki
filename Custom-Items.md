@@ -51,3 +51,4 @@ display_name: "Tutorial Item Name"
 ## Crafting Recipes
 
 ## Item Components
+See [[Item Components]] for a list of all Components
