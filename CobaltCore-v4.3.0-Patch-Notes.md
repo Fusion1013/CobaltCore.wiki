@@ -7,6 +7,7 @@
 - FEATURE: New action type: **LocationAction**
 - FEATURE: New action type: **PlayerAction**
 - FEATURE: New action: **AudioAction**
+- FEATURE: New action: **IsSneakingAction**
 - FEATURE: New action: **ItemConsumeAction**
 - FEATURE: New action: **VelocityAction**
 
