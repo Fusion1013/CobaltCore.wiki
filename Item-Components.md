@@ -21,6 +21,7 @@ Some Components implement the Actions System. For a full list of all actions, se
    charge_requirements: ## Required actions that must be completed for each charge tick
       - action1
       - action2
+      - ...
    reset_on_stop_charge: true ## True if the charge progress should be reset when it stops charging
    activation_actions: ## The actions to execute when the charge is released. Only accepts LivingEntityAction's
       - action1
