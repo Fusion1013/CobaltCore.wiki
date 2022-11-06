@@ -1,6 +1,8 @@
 # Overview
 Item Components modify advanced behavior of items. All variables loaded from files are optional. Example variables show the default variable value.
 
+Some Components implement the Actions System. For a full list of all actions, see [[Actions]]
+
 # Action Bar Component
 **NOTE: THE ACTION BAR COMPONENT IS MAINLY USED FOR TESTING. IT MIGHT WORK DIFFERENTLY OR FULLY STOP WORKING IN FUTURE VERSIONS**
 
