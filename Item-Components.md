@@ -15,7 +15,7 @@ Some Components implement the Actions System. For a full list of all actions, se
 **File Structure:**
 ```
 - charge_component
-   action_bar_text: "-- < [ Charge: [VALUE]% ] > --" ## [VALUE] will get replaced by the percentage charged value
+   action_bar_text: "-- < [ Charge: [VALUE]% ] > --" ## The text that should be displayed when the item is held. [VALUE] will get replaced by the percentage charged value
    display_on_zero: true ## True if the action bar should get displayed when the charge percentage is at 0
    charge_time: 20 ## The time in ticks it takes to charge the item
    charge_requirements: ## Required actions that must be completed for each charge tick
