@@ -15,10 +15,14 @@ Some Components implement the Actions System. For a full list of all actions, se
 **File Structure:**
 ```
 - charge_component
-   charge_time: 20 ## The time in ticks it takes to charge the item
-   display_on_zero: true ## True if the action bar should get displayed when the charge percentage is at 0
    action_bar_text: "-- < [ Charge: [VALUE]% ] > --" ## [VALUE] will get replaced by the percentage charged value
-   actions: ## The actions to execute when the charge is released. Only accepts LivingEntityAction's
+   display_on_zero: true ## True if the action bar should get displayed when the charge percentage is at 0
+   charge_time: 20 ## The time in ticks it takes to charge the item
+   charge_requirements: ## Required actions that must be completed for each charge tick
+      - action1
+      - action2
+   reset_on_stop_charge: true ## True if the charge progress should be reset when it stops charging
+   activation_actions: ## The actions to execute when the charge is released. Only accepts LivingEntityAction's
       - action1
       - action2
       - ...
