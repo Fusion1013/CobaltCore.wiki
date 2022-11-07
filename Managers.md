@@ -1,0 +1,2 @@
+# Overview
+All major Cobalt Systems are interacted with via `Manager`'s. Extend the `Manager` class to create your own manager and register it in the `reloadManagers()` method in your main class, using the `getManager(CobaltPlugin plugin, Class<T> managerClass)` method.
