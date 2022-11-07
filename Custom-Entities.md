@@ -1,4 +1,4 @@
-# Custom Entities
+# Overview
 The Custom Entity System contains methods for creating and spawning custom entities. Custom Entities need to be registered through the CustomEntityManager in order to show up in game.
 
 Example Entity:
