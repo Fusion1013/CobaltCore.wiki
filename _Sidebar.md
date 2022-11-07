@@ -9,6 +9,7 @@
   - [[Custom Items]]
     - [[Item Components]]
   - [[Database]]
+  - [[Localization]]
   - [[Particles]]
     - [[Particle Groups]]
     - [[Particle Styles]]
