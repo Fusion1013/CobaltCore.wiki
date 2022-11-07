@@ -9,7 +9,7 @@ public static final ICustomItem TUTORIAL_ITEM = CustomItemManager.register(new C
 ## Tutorial
 For this tutorial, we will be going through all of the basic options for item creation, then go into a few more complicated topics and provide additional links that provide deeper knowledge.
 
-##Item Anatomy
+## Item Anatomy
 There are 4 main sections to most items, which we will cover one at a time:
 * **Base Properties**: Basic properties of an item, such as Display Name, Lore and Visuals
 * **Enchantments**: This will touch on the Enchantment system, and how you can use it to create custom effects that can be used across multiple items.
