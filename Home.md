@@ -16,6 +16,7 @@ CobaltCore is built up by a number of different systems, that can be implemented
    * [[Item Components]]
 * [[Database]]
 * [[Localization]]
+* [[Managers]]
 * [[Particles]]
   * [[Particle Groups]]
   * [[Particle Styles]]
