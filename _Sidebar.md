@@ -10,6 +10,7 @@
     - [[Item Components]]
   - [[Database]]
   - [[Localization]]
+  - [[Managers]]
   - [[Particles]]
     - [[Particle Groups]]
     - [[Particle Styles]]
