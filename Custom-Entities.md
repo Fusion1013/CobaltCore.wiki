@@ -13,7 +13,7 @@ public static final ICustomEntity EXAMPLE_ENTITY = CustomEntityManager.register(
 ```
 The above code creates a new `ICustomEntity` with the zombie as a base, 100 health, a bossbar with an activation range of 10 blocks, 100xp on death, a 20% chance to drop a diamond on death, the charge ability with a cooldown of 8 seconds, and with a custom name of "Example Entity". See below for a list of every `EntityModule` and `AbilityModule`, and how to create your own.
 
-## Entity Modules
+# Entity Modules
 * **EntityAmbientSoundModule**: Adds ambient sounds to the entity.
 * **EntityBossBarModule**: Adds a bossbar to the entity
 * **EntityDropModule**: Adds a item and/or xp drops to the entity.
@@ -22,6 +22,6 @@ The above code creates a new `ICustomEntity` with the zombie as a base, 100 heal
 * **EntityPotionEffectModule**: Adds potion effects to the entity.
 * **EntityStateModule**: Adds a `StateEngine` to the entity.
 
-## Ability Modules
+# Ability Modules
 * **ChargeAbility**: Charges the nearest entity, damaging anything in its path.
 * **RageAbility**: Increases the speed and strength of the entity for a few seconds.
