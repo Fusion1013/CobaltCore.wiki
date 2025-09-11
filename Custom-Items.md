@@ -19,32 +19,58 @@ There are 4 main sections to most items, which we will cover one at a time:
 ## Base Properties
 All items must have an **Internal Name**. This is the name that will be used to refer to the item in the code. Should be unique for all items. Will not impact visuals of the item. The internal name is added through code:
 ```
-...new CobaltItem.Builder("internal_name")...
-```
-Or in the YML-file:
-```
-internal_name: your_internal_name
+Code: ...new CobaltItem.Builder("internal_name")...
+YML: internal_name: your_internal_name
 ```
 
 ### Optional Parameters
 **Material**:
 ```
-.material(Material.CLOCK)
-material: clock
+Code: .material(Material.CLOCK)
+YML: material: clock
 ```
 
 **Model Data**:
+If possible, use `item_model` instead
 ```
-.modelData(1337)
-model_data: 1337
+Code: .modelData(1337)
+YML: model_data: 1337
+```
+
+**Item Model**:
+```
+Code: .itemModel("")
+YML: item_model: ""
 ```
 
 **Display Name**:
 ```
-.itemName("Tutorial Item Name")
-display_name: "Tutorial Item Name"
+Code: .itemName("Tutorial Item Name")
+YML: display_name: "Tutorial Item Name"
 ```
 **NOTE**: Most item properties that take a string value get automatically passed through HexUtils, meaning color codes can be used to style text.
+
+### Metadata
+Some items can have extra metadata, such as books.
+
+**Book Author**:
+```
+YML: book_author: ""
+```
+
+**Book Generation**:
+Options: ["original","tattered","copy_of_original","copy_of_copy"]
+```
+YML: book_generation: ""
+```
+
+**Book Text**:
+```
+YML:
+book_text:
+ - "page 1 text"
+ - "page 2 text"
+```
 
 ## Enchantments
 
